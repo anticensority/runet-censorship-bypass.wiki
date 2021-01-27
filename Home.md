@@ -16,7 +16,8 @@
 7. [Альтернативы нашему расширению](https://github.com/anticensority/runet-censorship-bypass/wiki/Альтернативы-нашему-расширению)
 8. [Что означает %x на бейджике?](https://github.com/anticensority/runet-censorship-bypass/wiki/%D0%A7%D1%82%D0%BE-%D0%BE%D0%B7%D0%BD%D0%B0%D1%87%D0%B0%D0%B5%D1%82-%25x-%D0%BD%D0%B0-%D0%B1%D0%B5%D0%B9%D0%B4%D0%B6%D0%B8%D0%BA%D0%B5%3F)
 9. [For developers](https://bitbucket.org/snippets/anticensority/)
-10. Используйте панель с поиском среди страниц вики справа (прокси, пароль на прокси и т.п.).
+10. [Доступ к сайтам только "При нажатии" | Site access only "On click"](https://rebrand.ly/ac-site-access)
+11. Используйте панель с поиском среди страниц вики справа (прокси, пароль на прокси и т.п.).
 
 ## For English Speakers
 
