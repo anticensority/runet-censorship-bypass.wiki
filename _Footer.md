@@ -2,7 +2,6 @@
 [![Google WebStore rating][ws1]][ws2]
 [![Mozilla Add-on rating](https://img.shields.io/amo/rating/%7B290ce447-2abb-4d96-8384-7256dd4a1c43%7D?label=Firefox%20rating)][moz]
 [![Microsoft Edge Add-on rating][edgePic]][edgeLink]
-[![Флаг свободы слова][fs1]][fs2]
 
 [edgePic]: https://img.shields.io/badge/dynamic/json?label=Microsoft%20Edge%20rating&color=brightgreen&suffix=/5&query=%24.averageRating&url=https%3A%2F%2Fmicrosoftedge.microsoft.com%2Faddons%2Fgetproductdetailsbycrxid%2Fajgpnodjpffiagcfmifildjpoaeiobfh
 [edgeLink]: https://microsoftedge.microsoft.com/addons/detail/runet-censorship-bypass/ajgpnodjpffiagcfmifildjpoaeiobfh
