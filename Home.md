@@ -8,6 +8,7 @@
 1. __[Если расширение не работает](https://rebrand.ly/ac-support)__
 2. __[Частые проблемы с сайтами](https://rebrand.ly/ac-problems)__
 3. __[Проблемные сайты](https://rebrand.ly/ac-sites)__
+3. __[Как добавить свой сайт?](https://rebrand.ly/ac-own-sites)__
 5. [Напишите нам](https://rebrand.ly/ac-contact)
 2. [Разрешения и безопасность](https://rebrand.ly/ac-security), [Privacy Policy](https://rebrand.ly/ac-policy)
 3. [Разблокировать сайт по-другому](https://rebrand.ly/ac-unblock)
