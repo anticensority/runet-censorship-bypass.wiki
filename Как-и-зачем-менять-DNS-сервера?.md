@@ -25,3 +25,8 @@
    2. CloudFlare: 1.1.1.1 и 1.0.0.1
    3. https://www.quad9.net (сам не пользовался)
    4. https://www.opendns.com (сам не пользовался)
+
+![как-открыть-сетевые-адаптеры-под-windows](https://user-images.githubusercontent.com/1090811/173186082-00f057d5-3b98-4d1a-bad3-b5074acb4f3a.png)
+
+![как-сменить-dns-сервера-под-windows](https://user-images.githubusercontent.com/1090811/173186089-2a562b74-f41c-4c7b-9277-e7eb05c226fc.png)
+
