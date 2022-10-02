@@ -20,4 +20,4 @@
 
 Больше и более подробно: https://notes.valdikss.org.ru/access-tor-from-russia/.  
 Официальное руководство: https://tb-manual.torproject.org/ru/running-tor-browser/.  
-[Расширение и Tor](https://github.com/anticensority/runet-censorship-bypass/wiki/Расширение-и-TOR#user-content-Как-использовать-tor-с-нашим-расширением).
+[Расширение и Tor](https://github.com/anticensority/runet-censorship-bypass/wiki/Расширение-и-TOR#Как-использовать-tor-с-нашим-расширением).
