@@ -4,7 +4,8 @@
 ----------------------------------
 
 0. [Почему мы это делаем? Аргументы против цензуры](https://github.com/anticensority/runet-censorship-bypass/wiki/Почему-мы-это-делаем%3F-Аргументы-против-цензуры)
-0. [Расширение в WebStore](https://chrome.google.com/webstore/detail/обход-блокировок-рунета/npgcnondjocldhldegnakemclmfkngch)
+0. [Расширение в магазинах](https://github.com/anticensority/runet-censorship-bypass/#install--установка)
+0. __[Если расширение не устанавливается из магазинов расширений](https://github.com/anticensority/runet-censorship-bypass/wiki/Автономная-установка-расширения)__ (автономная установка из архива)
 1. __[Если расширение не работает](https://github.com/anticensority/runet-censorship-bypass/wiki/Если-расширение-не-работает)__
 2. __[Частые проблемы с сайтами](https://github.com/anticensority/runet-censorship-bypass/wiki/Частые-проблемы)__
 3. __[Проблемные сайты](https://github.com/anticensority/runet-censorship-bypass/wiki/Проблемные-сайты)__
