@@ -12,7 +12,7 @@
 | Поддержка FireFox       | Да                                    | Да
 | Преимущество            | Медленнее, но покрывает больше заблокированных сайтов | Работает в разных браузерах, в том числе в старых, не нужно своих прокси
 | Размер                  | ~2 MB                                 | ~858 KB
-| Сайт                    | https://rebrand.ly/ac-anticensority   | https://antizapret.prostovpn.org
+| Сайт                    | https://github.com/anticensority/runet-censorship-bypass/wiki/PAC-скрипт-«Антицензорити»-для-FireFox-и-Chrome   | https://antizapret.prostovpn.org
 
 Используйте _«Антизапрет»_, если у вас нет своих прокси. Этот PAC-скрипт покрывает не все случаи блокировок, но зато не нужно иметь своих прокси.
 
