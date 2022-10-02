@@ -3,8 +3,6 @@
 
 ----------------------------------
 
-__РКН ЗАБЛОКИРОВАЛ СОКРАЩАТЕЛЬ ССЫЛОК REBRAND.LY -- СТАТЬИ БУДУТ ОТКРЫВАТЬСЯ ТОЛЬКО ЛИБО ПОСЛЕ УСТАНОВКИ РАСШИРЕНИЯ, ЛИБО ИЗ ПАНЕЛИ СПРАВА.__
-
 0. [Почему мы это делаем? Аргументы против цензуры](https://github.com/anticensority/runet-censorship-bypass/wiki/Почему-мы-это-делаем%3F-Аргументы-против-цензуры)
 0. [Расширение в WebStore](https://chrome.google.com/webstore/detail/обход-блокировок-рунета/npgcnondjocldhldegnakemclmfkngch)
 1. __[Если расширение не работает](https://github.com/anticensority/runet-censorship-bypass/wiki/Если-расширение-не-работает)__
