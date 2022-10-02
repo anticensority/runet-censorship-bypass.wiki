@@ -7,12 +7,12 @@
 [edgeLink]: https://microsoftedge.microsoft.com/addons/detail/runet-censorship-bypass/ajgpnodjpffiagcfmifildjpoaeiobfh
 
 [d1]: https://img.shields.io/badge/Поддержать-❤-green.svg
-[d2]: https://rebrand.ly/ac-donate
+[d2]: https://github.com/anticensority/runet-censorship-bypass/wiki/Поддержать
 [ws1]: https://img.shields.io/chrome-web-store/rating/npgcnondjocldhldegnakemclmfkngch?label=WebStore%20rating
-[ws2]: https://rebrand.ly/ac-webstore
+[ws2]: https://chrome.google.com/webstore/detail/обход-блокировок-рунета/npgcnondjocldhldegnakemclmfkngch
 [fs1]: https://imgur.com/eCwKYLf.png
 [fs2]: https://en.wikipedia.org/wiki/Free_Speech_Flag
 
-[moz]: https://rebrand.ly/ac-firefox
+[moz]: https://addons.mozilla.org/en-US/firefox/addon/обход-блокировок-рунета/
 
 [old]: https://webchat.freenode.net/?channels=%23%23anticensorship
