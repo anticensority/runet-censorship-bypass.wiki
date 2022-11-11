@@ -15,6 +15,7 @@
 3. [Разблокировать сайт по-другому](https://anticensority.github.io/unblock/)
 4. ~~[Сообщить об ошибке](https://anticensority.github.io/error/0.0.0.17/)~~ (в разработке, пока пишите на почту)
 6. [PAC-скрипт «Антицензорити» для FireFox, Chrome, Android](https://github.com/anticensority/runet-censorship-bypass/wiki/PAC-скрипт-«Антицензорити»-для-FireFox-и-Chrome)
+6. [Чиним сайты со сломанными элементами](https://github.com/anticensority/runet-censorship-bypass/wiki/Чиним-сайты-со-сломанными-элементами)
 7. [Альтернативы нашему расширению](https://github.com/anticensority/runet-censorship-bypass/wiki/Альтернативы-нашему-расширению)
 8. [Что означает %x на бейджике?](https://github.com/anticensority/runet-censorship-bypass/wiki/Что-означает-%25x-на-бейджике%3F)
 9. [For developers](https://bitbucket.org/snippets/anticensority/)
