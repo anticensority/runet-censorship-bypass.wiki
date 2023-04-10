@@ -3,6 +3,8 @@
 
 ----------------------------------
 
+
+0. [Нас блокируют. Что делать?](https://github.com/anticensority/runet-censorship-bypass/wiki/Нас-блокируют.-Что-делать%3F)
 0. [Почему мы это делаем? Аргументы против цензуры](https://github.com/anticensority/runet-censorship-bypass/wiki/Почему-мы-это-делаем%3F-Аргументы-против-цензуры)
 0. [Расширение в магазинах](https://github.com/anticensority/runet-censorship-bypass/#install--установка)
 0. __[Если расширение не устанавливается из магазинов расширений](https://github.com/anticensority/runet-censorship-bypass/wiki/Автономная-установка-расширения)__ (автономная установка из архива)
