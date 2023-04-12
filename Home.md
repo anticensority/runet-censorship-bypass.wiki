@@ -22,7 +22,3 @@
 9. [For developers](https://bitbucket.org/snippets/anticensority/)
 10. [Доступ к сайтам только "При нажатии" | Site access only "On click"](https://github.com/anticensority/runet-censorship-bypass/wiki/Доступ-к-сайтам-только-%22При-нажатии%22-|-Site-access-only-%22On-click%22)
 11. Используйте панель с поиском среди страниц вики справа (прокси, пароль на прокси и т.п.).
-
-## For English Speakers
-
-If you have trouble with reading Russian -- email us via our [Google Group](https://groups.google.com/g/anticensority).
