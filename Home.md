@@ -3,7 +3,7 @@
 
 ----------------------------------
 
-0. Группа поддержки / Support group: https://groups.google.com/g/anticensority.
+0. Группа поддержки / Support group: https://groups.google.com/g/anticensority
 0. [Нас блокируют. Что делать?](https://github.com/anticensority/runet-censorship-bypass/wiki/Нас-блокируют.-Что-делать%3F)
 0. [Почему мы это делаем? Аргументы против цензуры](https://github.com/anticensority/runet-censorship-bypass/wiki/Почему-мы-это-делаем%3F-Аргументы-против-цензуры)
 0. [Расширение в магазинах](https://github.com/anticensority/runet-censorship-bypass/#install--установка)
@@ -21,4 +21,4 @@
 8. [Что означает %x на бейджике?](https://github.com/anticensority/runet-censorship-bypass/wiki/Что-означает-%25x-на-бейджике%3F)
 9. [For developers](https://bitbucket.org/snippets/anticensority/)
 10. [Доступ к сайтам только "При нажатии" | Site access only "On click"](https://github.com/anticensority/runet-censorship-bypass/wiki/Доступ-к-сайтам-только-%22При-нажатии%22-|-Site-access-only-%22On-click%22)
-11. Используйте панель с поиском среди страниц вики справа (прокси, пароль на прокси и т.п.).
+11. Используйте панель с поиском среди страниц вики справа (прокси, пароль на прокси и т.п.)
