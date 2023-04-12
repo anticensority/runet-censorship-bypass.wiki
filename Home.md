@@ -12,7 +12,6 @@
 2. __[Частые проблемы с сайтами](https://github.com/anticensority/runet-censorship-bypass/wiki/Частые-проблемы)__
 3. __[Проблемные сайты](https://github.com/anticensority/runet-censorship-bypass/wiki/Проблемные-сайты)__
 3. __[Как добавить свой сайт?](https://github.com/anticensority/runet-censorship-bypass/wiki/Как-добавить-свой-сайт%3F)__
-5. [Напишите нам](https://groups.google.com/g/anticensority)
 2. [Разрешения и безопасность](https://github.com/anticensority/runet-censorship-bypass/wiki/Разрешения-и-безопасность), [Privacy Policy](https://github.com/anticensority/runet-censorship-bypass/wiki/Privacy-Policy-|-Политика-конфиденциальности)
 3. [Разблокировать сайт по-другому](https://anticensority.github.io/unblock/)
 4. ~~[Сообщить об ошибке](https://anticensority.github.io/error/0.0.0.17/)~~ (в разработке, пока пишите на почту)
