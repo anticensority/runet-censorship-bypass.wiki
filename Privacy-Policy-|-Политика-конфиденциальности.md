@@ -8,12 +8,7 @@ From [developer.chrome.com](https://developer.chrome.com/webstore/program_polici
 
 ### Data We Collect Server-side
 
-1. We store PAC file requests (access logs) for up to 7 days to automatically manage IP-based access lists on proxy servers, to prevent unauthorized abusive usage.
-2. We collect number of PAC script downloads. Part of this data is collected on [Rebrandly] and [Firebase] servers.
-3. We collect number of clicks for each [Rebrandly] or [Firebase] link.
-
-[Rebrandly]: https://rebrandly.com
-[Firebase]: https://firebase.google.com/docs/dynamic-links
+The extension provides a free PAC-script with built-in proxies from the 3rd party anti-censorship project https://antizapret.prostovpn.org which stores PAC file requests (client IP, client user-agent) for up to 30 days to automatically manage IP-based access lists on proxy servers to prevent unauthorized abusive usage. I, the developer of the extension, interact with the antizapret project author but his project and this extension are separate parties and so should be trusted separately. Their privacy policy is provided in the FAQ section here (RU): https://antizapret.prostovpn.org:8443/faq.html.
 
 ### Data We Use Client-side
 
