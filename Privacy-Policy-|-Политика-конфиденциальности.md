@@ -34,8 +34,8 @@ Your provider still knows which sites you visit (via DNS, e.g.) if only you don'
 1. Extension is [open source](https://github.com/anticensority/runet-censorship-bypass).
 2. Deployed extension is transpiled, but not minimized or obfuscated.
 
-### Who Are We?
+### Who We Are?
 
-We are the Anticenosrity team, we sustain our own proxy servers called [Antizapret] (RU).
+We, the Anticensority team, are the creators of the extension Runet Censorship Bypass, which uses PAC-scripts and their built-in proxies from 3rd parties like project [Antizapret] (RU).
 
 [Antizapret]: https://antizapret.prostovpn.org
