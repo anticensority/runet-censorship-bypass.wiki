@@ -1,5 +1,4 @@
-Постоянная ссылка: https://rebrand.ly/ac-tor  
-Ссылка понадёжней: https://git.io/ac-tor
+Постоянная ссылка: https://git.io/ac-tor
 
 -----------------------------
 
