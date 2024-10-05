@@ -1,5 +1,4 @@
-Постоянная ссылка: https://rebrand.ly/ac-wiki  
-Ссылка понадёжней: https://git.io/ac-wiki
+Постоянная ссылка: https://git.io/ac-wiki
 
 ----------------------------------
 
