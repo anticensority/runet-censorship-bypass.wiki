@@ -1,4 +1,3 @@
-Permanent link: https://rebrand.ly/ac-policy  
 О безопасности на РУССКОМ: https://github.com/anticensority/runet-censorship-bypass/wiki/Разрешения-и-безопасность
 
 --------------------------------------------
